@@ -29,9 +29,11 @@
 }
 
 article {
-  background-color: #fa4c4d;
+  background-color: #54cb19;
   width: 35%;
   height: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px 2px white;
   margin-left: -150px;
 }
 
